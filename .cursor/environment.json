@@ -1,0 +1,16 @@
+{
+  "install": "npm install",
+  "start": "npx expo start --web --port 8081 --host lan",
+  "ports": [
+    {
+      "name": "expo-web",
+      "port": 8081
+    }
+  ],
+  "terminals": [
+    {
+      "name": "Expo Web",
+      "command": "npx expo start --web --port 8081 --host lan"
+    }
+  ]
+}
